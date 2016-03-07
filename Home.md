@@ -9,10 +9,9 @@ http://api.openweathermap.org/data/2.5/forecast/daily?q=boston&mode=json&units=m
 
 ###Three screens
 * ForecastFragment.java
-![](https://cloud.githubusercontent.com/assets/5489943/13558410/4e46cbd4-e3d2-11e5-8533-411fde33bee4.png)
-
 * DetailFragment.java
-![](https://cloud.githubusercontent.com/assets/5489943/13558409/4e421b16-e3d2-11e5-8e05-d78c99260c04.png)
-
 * SettingsActivity.java
-![](https://cloud.githubusercontent.com/assets/5489943/13558411/4e49b43e-e3d2-11e5-981a-0ae84d5e8731.png)
+
+<img src="https://cloud.githubusercontent.com/assets/5489943/13558410/4e46cbd4-e3d2-11e5-8533-411fde33bee4.png" width="250" height="420" />
+<img src="https://cloud.githubusercontent.com/assets/5489943/13558409/4e421b16-e3d2-11e5-8e05-d78c99260c04.png" width="250" height="420" />
+<img src="https://cloud.githubusercontent.com/assets/5489943/13558411/4e49b43e-e3d2-11e5-981a-0ae84d5e8731.png" width="250" height="420" />
